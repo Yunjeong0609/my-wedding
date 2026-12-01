@@ -18,7 +18,7 @@ const CONFIG = {
 
   // ── 메인 (히어로) ──
   groom: {
-    name: "이민재",
+    name: "민재",
     father: "이용무",
     mother: "김혜숙",
     fatherDeceased: false,
@@ -26,7 +26,7 @@ const CONFIG = {
   },
 
   bride: {
-    name: "최윤정",
+    name: "윤정",
     father: "최승일",
     mother: "이영우",
     fatherDeceased: false,
@@ -69,7 +69,7 @@ const CONFIG = {
 
   // ── 링크 공유 시 나타나는 문구 ──
   meta: {
-    title: "이민재 ♥ 최윤정 결혼합니다",
+    title: "민재 ♥ 윤정 결혼합니다",
     description: "2027년 3월 27일, 소중한 분들을 초대합니다."
   }
 };
